@@ -4,6 +4,8 @@ Here are some additional examples
 
 ### Create monthly mean fields from daily data and write results into netCDF files
 
+It converts daily gridded sea level data (distributed by CMEMS) to monthly means.
+
 #### file structrue
 ```
    | current folder
