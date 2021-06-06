@@ -6,8 +6,8 @@ The following script downloads salinity from HYCOM.
 ```matlab
 % Main_test
 % this is used to test the `FUN_nc_OpenDAP_with_limit`
-clear
-close all
+clear('all')
+close('all')
 clc
 
 %% ==== parameters ==== 
