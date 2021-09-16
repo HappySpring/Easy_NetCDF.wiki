@@ -9,5 +9,5 @@ Here are some additional examples
 
 ### OpenDAP
 + [[Download HYCOM data via OpenDAP]]
-+ [[]]
++ [[Demo OpenDAP Download a subset of curvilinear coordinates (ROMS) model output]]
 
