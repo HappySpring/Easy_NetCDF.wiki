@@ -10,5 +10,5 @@ Here are some additional examples
 
 ### OpenDAP
 + [[Download HYCOM data via OpenDAP]]
-+ [[Demo Download a subset of curvilinear coordinates model (eg., ROMS) output via OpenDAP]]
++ [[Demo   Download a subset of curvilinear coordinates model (eg., ROMS) output via OpenDAP]]
 
